@@ -1,0 +1,13 @@
+{
+  "name": "traveloop-runner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Traveloop app preview runner",
+  "scripts": {
+    "build": "node build-traveloop.cjs"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/preset-react": "^7.27.1"
+  }
+}
